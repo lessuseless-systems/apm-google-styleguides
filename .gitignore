@@ -1,0 +1,36 @@
+# General
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.swp
+
+# APM
+apm.xml
+AGENTS.md
+repomix-output.xml
+
+# Node/TypeScript
+node_modules/
+dist/
+coverage/
+
+# Go
+bin/
+*.exe
+*.test
+vendor/
+
+# Java
+*.class
+*.jar
+*.war
+target/
+.gradle/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/

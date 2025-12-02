@@ -1,0 +1,9 @@
+name: apm-google-styleguides
+version: 0.1.0
+description: Google Style Guides packaged for APM
+author: lessuseless
+
+scripts:
+  check-style: "copilot -p check-style.prompt.md"
+
+dependencies: {}
